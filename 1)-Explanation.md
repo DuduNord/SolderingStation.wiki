@@ -1,0 +1,3 @@
+The idea is to make a dual channel based on https://gitlab.com/pittinihub/solderingrt1
+The dual channel will be used to make a SMD soldering tool. 
+ANd why not using USB-C input instead of a 12 or 24V input, using a "Connecteur USB 3.1 Type C femelle, prise Type SMT avec carte" oor "Connecteur USB 3.1 Type C 6 broches, prise de Charge 3A 30V, 5 pièces, PCB Shield USB-C, Support broches, trou traversant"? 
